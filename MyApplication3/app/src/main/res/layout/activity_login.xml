@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F5F5F5">
+
+    <!-- Header -->
+    <LinearLayout
+        android:id="@+id/headerLogin"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#C62828"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="32dp">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="ING" android:textColor="#FFFFFF" android:textStyle="bold" android:textSize="20sp"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="La tienda del Inge" android:textColor="#FFFFFF" android:textSize="18sp"/>
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Iniciar sesión"
+            android:textSize="24sp"
+            android:textStyle="bold"/>
+        <TextView android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Entra con tu usuario"
+            android:textColor="#888888"
+            android:layout_marginBottom="16dp"/>
+
+        <EditText android:id="@+id/etUsuario"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Usuario"
+            android:inputType="text"
+            android:layout_marginBottom="8dp"/>
+
+        <EditText android:id="@+id/etPassword"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Contraseña"
+            android:inputType="textPassword"
+            android:layout_marginBottom="24dp"/>
+
+        <Button android:id="@+id/btnEntrar"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:text="Entrar"
+            android:backgroundTint="#C62828"
+            android:textColor="#FFFFFF"/>
+
+        <TextView android:id="@+id/tvOlvidaste"
+            android:layout_width="match_parent"
+
+            android:layout_height="wrap_content"
+            android:text="¿Olvidaste tu contraseña?"
+            android:gravity="center"
+            android:padding="16dp"
+            android:textColor="#1976D2"/>
+
+
+        <TextView android:id="@+id/tvCrearCuenta"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Crear Cuenta"
+            android:gravity="center"
+            android:padding="8dp"
+            android:textColor="#1976D2"/>
+    </LinearLayout>
+</LinearLayout>

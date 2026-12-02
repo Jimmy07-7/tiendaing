@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingVertical="12dp"
+    android:paddingHorizontal="16dp">
+
+    <ImageView
+        android:id="@+id/ivProducto"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:background="#E0E0E0"
+        android:padding="8dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/txtNombreProductoLote"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
+        android:text="Nombre del producto"
+        android:textColor="#333333"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toStartOf="@id/txtStockLote"
+        app:layout_constraintStart_toEndOf="@id/ivProducto"
+        app:layout_constraintTop_toTopOf="@id/ivProducto" />
+
+    <TextView
+        android:id="@+id/txtDetalleLote"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
+        android:text="Lote XXXX · vence\n00 xxx 0000"
+        android:textColor="#9E9E9E"
+        android:textSize="12sp"
+        app:layout_constraintEnd_toStartOf="@id/txtStockLote"
+        app:layout_constraintStart_toEndOf="@id/ivProducto"
+        app:layout_constraintTop_toBottomOf="@id/txtNombreProductoLote" />
+
+    <TextView
+        android:id="@+id/txtDiasRestantes"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="#FFCCBC"
+        android:paddingHorizontal="10dp"
+        android:paddingVertical="4dp"
+        android:text="0 días"
+        android:textColor="#D84315"
+        android:textSize="12sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/txtStockLote"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="12dp"
+        android:text="0 de 0"
+        android:textColor="#333333"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/txtDiasRestantes"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <View
+        android:layout_width="0dp"
+        android:layout_height="1dp"
+        android:layout_marginTop="12dp"
+        android:background="#E0E0E0"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/ivProducto" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Tema "Bridge": conserva el aspecto de AppCompat (los Button con android:backgroundTint
+         siguen funcionando) pero habilita BottomNavigationView y FloatingActionButton,
+         que se cierran con error si el tema no es de Material Components. -->
+    <style name="Theme.MyApplication" parent="Theme.MaterialComponents.Light.NoActionBar.Bridge">
+        <item name="colorPrimary">#C62828</item>
+        <item name="colorPrimaryVariant">#8E0000</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorSecondary">#E64A19</item>
+        <item name="colorOnSecondary">#FFFFFF</item>
+        <item name="colorAccent">#E64A19</item>
+    </style>
+</resources>

@@ -1,0 +1,562 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FAFAFA"
+    tools:context=".MasFragment">
+
+    <!-- Header Rojo -->
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/headerLayout"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:background="#E64A19"
+        android:padding="16dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <TextView
+            android:id="@+id/tvHeaderTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="La tienda del Inge"
+            android:textColor="@android:color/white"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/tvHeaderSubtitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Más opciones"
+            android:textColor="@android:color/white"
+            android:textSize="12sp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tvHeaderTitle" />
+
+        <TextView
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:background="#FFC107"
+            android:gravity="center"
+            android:text="ING"
+            android:textColor="@android:color/black"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <!-- Contenido Central Scrolleable ajustado al fondo -->
+    <ScrollView
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:fillViewport="true"
+        app:layout_constraintTop_toBottomOf="@id/headerLayout"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <!-- Títulos -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Más opciones"
+                android:textColor="#333333"
+                android:textSize="22sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:text="Administración de la tienda"
+                android:textColor="#757575"
+                android:textSize="14sp" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginTop="16dp"
+                android:background="#CCCCCC" />
+
+            <!-- Opción 1: Categorías -->
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@+id/btnCategorias"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="?attr/selectableItemBackground"
+                android:paddingVertical="12dp">
+
+                <TextView
+                    android:id="@+id/iconCategorias"
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:background="#FFCCBC"
+                    android:gravity="center"
+                    android:text="C"
+                    android:textColor="#D84315"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <TextView
+                    android:id="@+id/tvCatTitle"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="16dp"
+                    android:text="Categorías"
+                    android:textColor="#333333"
+                    android:textSize="14sp"
+                    android:textStyle="bold"
+                    app:layout_constraintBottom_toTopOf="@id/tvCatDesc"
+                    app:layout_constraintEnd_toStartOf="@id/icChevron1"
+                    app:layout_constraintStart_toEndOf="@id/iconCategorias"
+                    app:layout_constraintTop_toTopOf="@id/iconCategorias" />
+
+                <TextView
+                    android:id="@+id/tvCatDesc"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="16dp"
+                    android:text="Organiza tus productos"
+                    android:textColor="#9E9E9E"
+                    android:textSize="12sp"
+                    app:layout_constraintBottom_toBottomOf="@id/iconCategorias"
+                    app:layout_constraintEnd_toStartOf="@id/icChevron1"
+                    app:layout_constraintStart_toEndOf="@id/iconCategorias"
+                    app:layout_constraintTop_toBottomOf="@id/tvCatTitle" />
+
+                <TextView
+                    android:id="@+id/icChevron1"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="›"
+                    android:textColor="#9E9E9E"
+                    android:textSize="24sp"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="#CCCCCC" />
+
+            <!-- Opción 2: Proveedores -->
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@+id/btnProveedores"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="?attr/selectableItemBackground"
+                android:paddingVertical="12dp">
+
+                <TextView
+                    android:id="@+id/iconProv"
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:background="#FFCCBC"
+                    android:gravity="center"
+                    android:text="P"
+                    android:textColor="#D84315"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <TextView
+                    android:id="@+id/tvProvTitle"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="16dp"
+                    android:text="Proveedores"
+                    android:textColor="#333333"
+                    android:textSize="14sp"
+                    android:textStyle="bold"
+                    app:layout_constraintBottom_toTopOf="@id/tvProvDesc"
+                    app:layout_constraintEnd_toStartOf="@id/icChevron2"
+                    app:layout_constraintStart_toEndOf="@id/iconProv"
+                    app:layout_constraintTop_toTopOf="@id/iconProv" />
+
+                <TextView
+                    android:id="@+id/tvProvDesc"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="16dp"
+                    android:text="Contactos de surtido"
+                    android:textColor="#9E9E9E"
+                    android:textSize="12sp"
+                    app:layout_constraintBottom_toBottomOf="@id/iconProv"
+                    app:layout_constraintEnd_toStartOf="@id/icChevron2"
+                    app:layout_constraintStart_toEndOf="@id/iconProv"
+                    app:layout_constraintTop_toBottomOf="@id/tvProvTitle" />
+
+                <TextView
+                    android:id="@+id/icChevron2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="›"
+                    android:textColor="#9E9E9E"
+                    android:textSize="24sp"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="#CCCCCC" />
+
+            <!-- Opción 3: Resurtir -->
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@+id/btnResurtir"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="?attr/selectableItemBackground"
+                android:paddingVertical="12dp">
+
+                <TextView
+                    android:id="@+id/iconRes"
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:background="#FFCCBC"
+                    android:gravity="center"
+                    android:text="R"
+                    android:textColor="#D84315"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <TextView
+                    android:id="@+id/tvResTitle"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="16dp"
+                    android:text="Resurtir"
+                    android:textColor="#333333"
+                    android:textSize="14sp"
+                    android:textStyle="bold"
+                    app:layout_constraintBottom_toTopOf="@id/tvResDesc"
+                    app:layout_constraintEnd_toStartOf="@id/icChevron3"
+                    app:layout_constraintStart_toEndOf="@id/iconRes"
+                    app:layout_constraintTop_toTopOf="@id/iconRes" />
+
+                <TextView
+                    android:id="@+id/tvResDesc"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="16dp"
+                    android:text="Pedido por stock bajo"
+                    android:textColor="#9E9E9E"
+                    android:textSize="12sp"
+                    app:layout_constraintBottom_toBottomOf="@id/iconRes"
+                    app:layout_constraintEnd_toStartOf="@id/icChevron3"
+                    app:layout_constraintStart_toEndOf="@id/iconRes"
+                    app:layout_constraintTop_toBottomOf="@id/tvResTitle" />
+
+                <TextView
+                    android:id="@+id/icChevron3"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="›"
+                    android:textColor="#9E9E9E"
+                    android:textSize="24sp"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="#CCCCCC" />
+
+            <!-- Opción 4: Reportes de ventas -->
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@+id/btnReportes"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="?attr/selectableItemBackground"
+                android:paddingVertical="12dp">
+
+                <TextView
+                    android:id="@+id/iconRep"
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:background="#FFCCBC"
+                    android:gravity="center"
+                    android:text="V"
+                    android:textColor="#D84315"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <TextView
+                    android:id="@+id/tvRepTitle"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="16dp"
+                    android:text="Reportes de ventas"
+                    android:textColor="#333333"
+                    android:textSize="14sp"
+                    android:textStyle="bold"
+                    app:layout_constraintBottom_toTopOf="@id/tvRepDesc"
+                    app:layout_constraintEnd_toStartOf="@id/icChevron4"
+                    app:layout_constraintStart_toEndOf="@id/iconRep"
+                    app:layout_constraintTop_toTopOf="@id/iconRep" />
+
+                <TextView
+                    android:id="@+id/tvRepDesc"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="16dp"
+                    android:text="Ventas por periodo y método"
+                    android:textColor="#9E9E9E"
+                    android:textSize="12sp"
+                    app:layout_constraintBottom_toBottomOf="@id/iconRep"
+                    app:layout_constraintEnd_toStartOf="@id/icChevron4"
+                    app:layout_constraintStart_toEndOf="@id/iconRep"
+                    app:layout_constraintTop_toBottomOf="@id/tvRepTitle" />
+
+                <TextView
+                    android:id="@+id/icChevron4"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="›"
+                    android:textColor="#9E9E9E"
+                    android:textSize="24sp"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="#CCCCCC" />
+
+            <!-- Opción extra: Clientes -->
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@+id/btnClientes"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="?attr/selectableItemBackground"
+                android:paddingVertical="12dp">
+
+                <TextView
+                    android:id="@+id/iconClientes"
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:background="#FFCCBC"
+                    android:gravity="center"
+                    android:text="L"
+                    android:textColor="#D84315"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <TextView
+                    android:id="@+id/tvClientesTitle"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="16dp"
+                    android:text="Clientes"
+                    android:textColor="#333333"
+                    android:textSize="14sp"
+                    android:textStyle="bold"
+                    app:layout_constraintBottom_toTopOf="@id/tvClientesDesc"
+                    app:layout_constraintEnd_toStartOf="@id/icChevronClientes"
+                    app:layout_constraintStart_toEndOf="@id/iconClientes"
+                    app:layout_constraintTop_toTopOf="@id/iconClientes" />
+
+                <TextView
+                    android:id="@+id/tvClientesDesc"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="16dp"
+                    android:text="Directorio de clientes"
+                    android:textColor="#9E9E9E"
+                    android:textSize="12sp"
+                    app:layout_constraintBottom_toBottomOf="@id/iconClientes"
+                    app:layout_constraintEnd_toStartOf="@id/icChevronClientes"
+                    app:layout_constraintStart_toEndOf="@id/iconClientes"
+                    app:layout_constraintTop_toBottomOf="@id/tvClientesTitle" />
+
+                <TextView
+                    android:id="@+id/icChevronClientes"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="›"
+                    android:textColor="#9E9E9E"
+                    android:textSize="24sp"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="#CCCCCC" />
+
+            <!-- Opción extra: Personal -->
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@+id/btnPersonal"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="?attr/selectableItemBackground"
+                android:paddingVertical="12dp">
+
+                <TextView
+                    android:id="@+id/iconPersonal"
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:background="#FFCCBC"
+                    android:gravity="center"
+                    android:text="U"
+                    android:textColor="#D84315"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <TextView
+                    android:id="@+id/tvPersonalTitle"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="16dp"
+                    android:text="Personal"
+                    android:textColor="#333333"
+                    android:textSize="14sp"
+                    android:textStyle="bold"
+                    app:layout_constraintBottom_toTopOf="@id/tvPersonalDesc"
+                    app:layout_constraintEnd_toStartOf="@id/icChevronPersonal"
+                    app:layout_constraintStart_toEndOf="@id/iconPersonal"
+                    app:layout_constraintTop_toTopOf="@id/iconPersonal" />
+
+                <TextView
+                    android:id="@+id/tvPersonalDesc"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="16dp"
+                    android:text="Usuarios registrados"
+                    android:textColor="#9E9E9E"
+                    android:textSize="12sp"
+                    app:layout_constraintBottom_toBottomOf="@id/iconPersonal"
+                    app:layout_constraintEnd_toStartOf="@id/icChevronPersonal"
+                    app:layout_constraintStart_toEndOf="@id/iconPersonal"
+                    app:layout_constraintTop_toBottomOf="@id/tvPersonalTitle" />
+
+                <TextView
+                    android:id="@+id/icChevronPersonal"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="›"
+                    android:textColor="#9E9E9E"
+                    android:textSize="24sp"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="#CCCCCC" />
+
+            <!-- Opción 5: Cerrar sesión -->
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@+id/btnCerrarSesion"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="?attr/selectableItemBackground"
+                android:paddingVertical="12dp">
+
+                <TextView
+                    android:id="@+id/iconCerrar"
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:background="#FFCCBC"
+                    android:gravity="center"
+                    android:text="S"
+                    android:textColor="#D84315"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <TextView
+                    android:id="@+id/tvCerTitle"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="16dp"
+                    android:text="Cerrar sesión"
+                    android:textColor="#333333"
+                    android:textSize="14sp"
+                    android:textStyle="bold"
+                    app:layout_constraintBottom_toTopOf="@id/tvCerDesc"
+                    app:layout_constraintEnd_toStartOf="@id/icChevron5"
+                    app:layout_constraintStart_toEndOf="@id/iconCerrar"
+                    app:layout_constraintTop_toTopOf="@id/iconCerrar" />
+
+                <TextView
+                    android:id="@+id/tvCerDesc"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="16dp"
+                    android:text="Salir de esta cuenta"
+                    android:textColor="#9E9E9E"
+                    android:textSize="12sp"
+                    app:layout_constraintBottom_toBottomOf="@id/iconCerrar"
+                    app:layout_constraintEnd_toStartOf="@id/icChevron5"
+                    app:layout_constraintStart_toEndOf="@id/iconCerrar"
+                    app:layout_constraintTop_toBottomOf="@id/tvCerTitle" />
+
+                <TextView
+                    android:id="@+id/icChevron5"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="›"
+                    android:textColor="#9E9E9E"
+                    android:textSize="24sp"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="#CCCCCC" />
+
+        </LinearLayout>
+    </ScrollView>
+</androidx.constraintlayout.widget.ConstraintLayout>
